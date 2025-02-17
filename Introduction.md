@@ -1,0 +1,5 @@
+Balance is a key part of how we move. Whether it's an athlete making a quick turn, a dancer spinning, or someone simply walking on uneven ground, stability helps us stay in control. For athletes, good balance means better performance and fewer injuries. It can be the difference between winning and losing.
+
+But what really affects balance? How can we measure and improve it? These questions drive our Human Body Stability Project. While balance is important in both sports and daily life, we still don’t fully understand how to train and improve it in the best way. Can new technology help?
+
+This project explores the use of computer vision and AI to analyze balance in a new way. By combining modern technology with existing balance tests, we aim to find better, more accurate ways to measure and improve stability.
